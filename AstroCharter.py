@@ -778,7 +778,7 @@ class AstrologyChartGenerator(QMainWindow):
             stem = Path(svg_path).stem
             title = stem.replace(" - Natal Chart (Pastel)", "").replace(" (Pastel)", "")
             html_parts = ["<html><body style='font-family: Arial, sans-serif; background:#FFF7FB; color:#4A3B47; padding:28px;'>"]
-            html_parts.append(f"<h1 style='color:#DB6EC0;'>📖 {title} — the complete chart in plain English</h1>")
+            html_parts.append(f"<h1 style='color:#DB6EC0;'>📖 {title}: the complete chart in plain English</h1>")
             if birthplace:
                 html_parts.append(f"<p>A map of the sky at the moment of birth, as seen from <b>{birthplace}</b>.</p>")
             if data["info"]:
@@ -789,7 +789,7 @@ class AstrologyChartGenerator(QMainWindow):
                 html_parts.append("<h2 style='color:#375B73;'>🪐 Where each body was in the zodiac</h2><ul>")
                 for name, deg, sign, retro in data["points"]:
                     sign_txt = f" in <b>{sign}</b>" if sign else ""
-                    retro_txt = " — retrograde (appears to move backwards)" if retro else ""
+                    retro_txt = " (retrograde, appears to move backwards)" if retro else ""
                     html_parts.append(f"<li><b>{name}</b>{sign_txt} at {deg}{retro_txt}</li>")
                 html_parts.append("</ul>")
             if data["cusps"]:
@@ -797,10 +797,10 @@ class AstrologyChartGenerator(QMainWindow):
                 for num, sign, deg in data["cusps"]:
                     extra = ""
                     if num == 1:
-                        extra = " — the Ascendant (rising sign), your first impression"
+                        extra = " (the Ascendant / rising sign, your first impression)"
                     if num == 10:
-                        extra = " — the Midheaven, career & public life"
-                    meaning = "" if num in (1, 10) else f" — {HOUSE_MEANINGS.get(num, '')}"
+                        extra = " (the Midheaven, career & public life)"
+                    meaning = "" if num in (1, 10) else f": {HOUSE_MEANINGS.get(num, '')}"
                     html_parts.append(f"<li><b>House {num}</b> begins in {sign} at {deg}{extra}{meaning}.</li>")
                 html_parts.append("</ul>")
             if data["elements"]:
@@ -812,10 +812,10 @@ class AstrologyChartGenerator(QMainWindow):
                     html_parts.append(f"<li><b>{from_point.replace('_', ' ')}</b> is {word} <b>{to_point.replace('_', ' ')}</b></li>")
                 html_parts.append("</ul>")
             html_parts.append("<h2 style='color:#375B73;'>🎡 How to read the wheel</h2><ul>"
-                              "<li><b>Outer colored ring</b>: the 12 zodiac signs — each planet's symbol sits inside the sign it occupied.</li>"
-                              "<li><b>Numbered wedges (1–12)</b>: the houses (Placidus system) — the life areas where each planet's energy plays out.</li>"
+                              "<li><b>Outer colored ring</b>: the 12 zodiac signs; each planet's symbol sits inside the sign it occupied.</li>"
+                              "<li><b>Numbered wedges (1–12)</b>: the houses (Placidus system), showing the life areas where each planet's energy plays out.</li>"
                               "<li><b>Lines crossing the center</b>: aspects, the angles between planets. Green lines are easy and flowing, pink/red lines are tense and motivating, yellow lines blend both.</li>"
-                              "<li><b>'R' beside a planet</b>: retrograde — the planet appears to move backwards from Earth's viewpoint.</li>"
+                              "<li><b>'R' beside a planet</b>: retrograde, meaning the planet appears to move backwards from Earth's viewpoint.</li>"
                               "<li><b>Points list (right of the wheel)</b>: the exact position of every body and house cusp, written as degrees°minutes' inside its sign.</li>"
                               "<li><b>Aspect grid (bottom right)</b>: a table of every aspect between planets, using the same colored symbols as the lines.</li>"
                               "</ul>")

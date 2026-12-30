@@ -1,6 +1,6 @@
 # 🌟 Astrology Chart Generator 🌙✨
 
-A magical desktop application for generating beautiful, customizable astrology charts — **Natal**, **Transit**, and **Synastry** — wrapped in a soft pastel "magical girl" aesthetic. Built with Python, PyQt5, and Kerykeion.
+A magical desktop application for generating beautiful, customizable astrology charts (**Natal**, **Transit**, and **Synastry**) wrapped in a soft pastel "magical girl" aesthetic. Built with Python, PyQt5, and Kerykeion.
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)
@@ -10,15 +10,15 @@ A magical desktop application for generating beautiful, customizable astrology c
 
 ## ✨ Features
 
-- 🪐 **Natal Charts** — the exact sky at the moment of birth
-- 🌍 **Transit Charts** — today's sky overlaid on a natal chart
-- 💞 **Synastry Charts** — a compatibility wheel between two people
-- 🎨 **Pastel Magical-Girl Theme** — every chart is recolored into a soft pastel palette
-- 📖 **Plain-English Translation Tab** — every planet, cusp, aspect & lunar phase written out in words (also saved as an HTML file)
-- 🕐 **12-hour AM/PM Time Entry** — with automatic 24-hour conversion
-- 📁 **Recent Charts Dashboard** — double-click any saved chart to reopen it instantly
-- 💾 **Custom Save Folders** — charts + English notes archive wherever you choose
-- 🌐 **Swiss Ephemeris Precision** — astronomical accuracy via Kerykeion (internet needed only for geocoding)
+- 🪐 **Natal Charts:** the exact sky at the moment of birth
+- 🌍 **Transit Charts:** today's sky overlaid on a natal chart
+- 💞 **Synastry Charts:** a compatibility wheel between two people
+- 🎨 **Pastel Magical-Girl Theme:** every chart is recolored into a soft pastel palette
+- 📖 **Plain-English Translation Tab:** every planet, cusp, aspect & lunar phase written out in words (also saved as an HTML file)
+- 🕐 **12-hour AM/PM Time Entry:** with automatic 24-hour conversion
+- 📁 **Recent Charts Dashboard:** double-click any saved chart to reopen it instantly
+- 💾 **Custom Save Folders:** charts + English notes archive wherever you choose
+- 🌐 **Swiss Ephemeris Precision:** astronomical accuracy via Kerykeion (internet needed only for geocoding)
 
 ## 🚀 Reference Images
 
@@ -70,7 +70,7 @@ pyinstaller --noconfirm --onefile --windowed --name "AstrologyChartGenerator" \
 
 ## 🧭 Using the App
 
-1. Fill in the **Main Person** card — name, birth date, time (1–12 + AM/PM), city & country.
+1. Fill in the **Main Person** card: name, birth date, time (1–12 + AM/PM), city & country.
 2. Optionally fill in the **Second Person** card for synastry charts.
 3. Click a generate button: *Natal*, *Transit* (for either person), or *Synastry* (for the pair).
 4. The pastel chart opens in a tab, and a **📖 English tab** opens beside it explaining every placement in plain words.
@@ -88,16 +88,16 @@ astrology_icon.png            # Optional window icon
 
 ## 🙏 Credits & Technologies
 
-- [Kerykeion](https://github.com/g-battaglia/kerykeion) — astrological calculations & SVG chart engine (Swiss Ephemeris)
-- [PyQt5 / QtWebEngine](https://www.riverbankcomputing.com/software/pyqt/) — GUI & SVG rendering
-- [geopy](https://github.com/geopy/geopy) + [timezonefinder](https://github.com/jannikmi/timezonefinder) — geocoding & timezone resolution
-- SVG post-processing & English translation engine — hand-rolled with ❤️
+- [Kerykeion](https://github.com/g-battaglia/kerykeion): astrological calculations & SVG chart engine (Swiss Ephemeris)
+- [PyQt5 / QtWebEngine](https://www.riverbankcomputing.com/software/pyqt/): GUI & SVG rendering
+- [geopy](https://github.com/geopy/geopy) + [timezonefinder](https://github.com/jannikmi/timezonefinder): geocoding & timezone resolution
+- SVG post-processing & English translation engine: hand-rolled with ❤️
 
 ## 🐞 Troubleshooting
 
 - **macOS blocks the app:** Right-click → Open → Open (it's unsigned, this is normal).
 - **Linux won't execute the file:** `chmod +x AstrologyChartGenerator-Linux`
-- **Chart looks black in some viewers:** Regenerate it — the app inlines all colors so any viewer can read them.
+- **Chart looks black in some viewers:** Regenerate it, since the app inlines all colors so any viewer can read them.
 - **Geocoding error:** Check your internet connection; city lookup requires network access.
 
 ---
@@ -105,5 +105,5 @@ astrology_icon.png            # Optional window icon
 Made with 💕 and starlight by **Nyahmii**
 
 ## 🌟 Special Thanks
-* **Qwen3.8-Max** 🤖✨ — For being the ultimate debugging companion, wrestling with Docker containers, solving glibc archaeology, and helping bring this pastel dream to life.
+* **Qwen3.8-Max** 🤖✨: For being the ultimate debugging companion, wrestling with Docker containers, solving glibc archaeology, and helping bring this pastel dream to life.
 
