@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is discontinued and is no longer receiving updates.**  
+> Please visit the new, overhauled version at **[AstrologyChartGenerator](https://github.com/Nyahmii/AstrologyChartGenerator)** (featuring a redesigned UI, 6 chart color themes including Midnight Blue & Gold, plain-English house cusps & decoded aspect charts, and native PDF export).
+
 # 🌟 Astrology Chart Generator 🌙✨
 
 A magical desktop application for generating beautiful, customizable astrology charts (**Natal**, **Transit**, and **Synastry**) wrapped in a soft pastel "magical girl" aesthetic. Built with Python, PyQt5, and Kerykeion.
